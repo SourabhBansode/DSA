@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0217-contains-duplicate](https://github.com/SourabhBansode/DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/SourabhBansode/DSA/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/SourabhBansode/DSA/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0724-find-pivot-index](https://github.com/SourabhBansode/DSA/tree/main/0724-find-pivot-index/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/SourabhBansode/DSA/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/SourabhBansode/DSA/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/SourabhBansode/DSA/tree/main/1920-build-array-from-permutation/) | Easy |
@@ -59,5 +60,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/SourabhBansode/DSA/tree/main/0238-product-of-array-except-self/) | Medium |
+| [0724-find-pivot-index](https://github.com/SourabhBansode/DSA/tree/main/0724-find-pivot-index/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/SourabhBansode/DSA/tree/main/1480-running-sum-of-1d-array/) | Easy |
 <!---LeetCode Topics End-->
