@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/SourabhBansode/DSA/tree/main/0217-contains-duplicate/) | Easy |
+| [0238-product-of-array-except-self](https://github.com/SourabhBansode/DSA/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/SourabhBansode/DSA/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/SourabhBansode/DSA/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1920-build-array-from-permutation](https://github.com/SourabhBansode/DSA/tree/main/1920-build-array-from-permutation/) | Easy |
@@ -53,4 +54,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/SourabhBansode/DSA/tree/main/0349-intersection-of-two-arrays/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0238-product-of-array-except-self](https://github.com/SourabhBansode/DSA/tree/main/0238-product-of-array-except-self/) | Medium |
 <!---LeetCode Topics End-->
