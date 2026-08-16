@@ -71,4 +71,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/SourabhBansode/DSA/tree/main/0020-valid-parentheses/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/SourabhBansode/DSA/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 <!---LeetCode Topics End-->
