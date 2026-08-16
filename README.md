@@ -75,4 +75,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/SourabhBansode/DSA/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
+| [2652-sum-multiples](https://github.com/SourabhBansode/DSA/tree/main/2652-sum-multiples/) | Easy |
 <!---LeetCode Topics End-->
