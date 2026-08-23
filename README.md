@@ -14,6 +14,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0904-fruit-into-baskets](https://github.com/SourabhBansode/DSA/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/SourabhBansode/DSA/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/SourabhBansode/DSA/tree/main/1920-build-array-from-permutation/) | Easy |
+| [2942-find-words-containing-character](https://github.com/SourabhBansode/DSA/tree/main/2942-find-words-containing-character/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -38,6 +39,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0438-find-all-anagrams-in-a-string](https://github.com/SourabhBansode/DSA/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0567-permutation-in-string](https://github.com/SourabhBansode/DSA/tree/main/0567-permutation-in-string/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/SourabhBansode/DSA/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [2942-find-words-containing-character](https://github.com/SourabhBansode/DSA/tree/main/2942-find-words-containing-character/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
