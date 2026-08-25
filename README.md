@@ -12,6 +12,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0349-intersection-of-two-arrays](https://github.com/SourabhBansode/DSA/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0724-find-pivot-index](https://github.com/SourabhBansode/DSA/tree/main/0724-find-pivot-index/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/SourabhBansode/DSA/tree/main/0904-fruit-into-baskets/) | Medium |
+| [1470-shuffle-the-array](https://github.com/SourabhBansode/DSA/tree/main/1470-shuffle-the-array/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/SourabhBansode/DSA/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1720-decode-xored-array](https://github.com/SourabhBansode/DSA/tree/main/1720-decode-xored-array/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/SourabhBansode/DSA/tree/main/1920-build-array-from-permutation/) | Easy |
