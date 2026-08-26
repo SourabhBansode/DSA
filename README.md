@@ -14,6 +14,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0904-fruit-into-baskets](https://github.com/SourabhBansode/DSA/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1470-shuffle-the-array](https://github.com/SourabhBansode/DSA/tree/main/1470-shuffle-the-array/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/SourabhBansode/DSA/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/SourabhBansode/DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1720-decode-xored-array](https://github.com/SourabhBansode/DSA/tree/main/1720-decode-xored-array/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/SourabhBansode/DSA/tree/main/1920-build-array-from-permutation/) | Easy |
 | [2942-find-words-containing-character](https://github.com/SourabhBansode/DSA/tree/main/2942-find-words-containing-character/) | Easy |
@@ -31,6 +32,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0438-find-all-anagrams-in-a-string](https://github.com/SourabhBansode/DSA/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0567-permutation-in-string](https://github.com/SourabhBansode/DSA/tree/main/0567-permutation-in-string/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/SourabhBansode/DSA/tree/main/0904-fruit-into-baskets/) | Medium |
+| [1512-number-of-good-pairs](https://github.com/SourabhBansode/DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -87,6 +89,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/SourabhBansode/DSA/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [1512-number-of-good-pairs](https://github.com/SourabhBansode/DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/SourabhBansode/DSA/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/SourabhBansode/DSA/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 | [2652-sum-multiples](https://github.com/SourabhBansode/DSA/tree/main/2652-sum-multiples/) | Easy |
@@ -102,4 +105,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/SourabhBansode/DSA/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1512-number-of-good-pairs](https://github.com/SourabhBansode/DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 <!---LeetCode Topics End-->
